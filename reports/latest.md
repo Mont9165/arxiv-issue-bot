@@ -1,16 +1,32 @@
 # arXiv デイリーサマリー — 2026-12-16
 
-**新着 20 件**（UTC の収集日基準。公開日は各項目に記載）
+**新着 24 件**（UTC の収集日基準。公開日は各項目に記載）
 
 - 対象分野: `cs.DB`, `cs.SE`
 - キーワード: `semantic`, `Semantic Operators`, `database`, `DBMS`, `cardinality estimation`, `query optimization`, `large language model`
-- 主分野別: `cs.AI` 2 件、`cs.CR` 3 件、`cs.DB` 7 件、`cs.PL` 1 件、`cs.SE` 7 件
+- 主分野別: `cs.AI` 3 件、`cs.CR` 3 件、`cs.DB` 9 件、`cs.PL` 1 件、`cs.SE` 8 件
 
 各項目は原文の要旨冒頭の短い抜粋です。全文は「詳細」から読めます。
+
+<!-- arxiv:2612.25012 -->
+- **[QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing](http://arxiv.org/abs/2612.25012v1)** （2026-12-15 / `cs.DB`） [詳細](../data/papers/2026-12-15_QNDB-A-Prototype-Open-Source-Quantum-Native-Database-Engine-for-Fault-Tolerant-Data-Management-and-Grover-Accelerated-Query-Processing_2612.25012.md)
+  Quantum algorithms such as Grover search and HHL offer provable asymptotic speedups over classical counterparts, yet few systems attempt to integrate these algorithms with data encoding, fault-tolerant storage, and distributed consensus…
+
+<!-- arxiv:2612.24918 -->
+- **[Undecidability of bag query containment and unconditional linear information inequalities](http://arxiv.org/abs/2612.24918v1)** （2026-12-15 / `cs.DB`） [詳細](../data/papers/2026-12-15_Undecidability-of-bag-query-containment-and-unconditional-linear-information-inequalities_2612.24918.md)
+  We prove that containment of Boolean conjunctive queries is co-r.e.-complete under both bag and bag-set semantics, answering a question of Chaudhuri and Vardi from 1993.
 
 <!-- arxiv:2612.24625 -->
 - **[CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](http://arxiv.org/abs/2612.24625v1)** （2026-12-15 / `cs.AI`） [詳細](../data/papers/2026-12-15_CertMem-Towards-Reliable-Long-Term-Memory-for-LLM-Agents-via-Certain-Answers_2612.24625.md)
   Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction.
+
+<!-- arxiv:2612.24519 -->
+- **[Reasoning Length, Calculation Errors and Condition Dilution on WindBench](http://arxiv.org/abs/2612.24519v1)** （2026-12-15 / `cs.AI`） [詳細](../data/papers/2026-12-15_Reasoning-Length-Calculation-Errors-and-Condition-Dilution-on-WindBench_2612.24519.md)
+  Evaluations of large language models (LLMs) in wind energy have focused primarily on domain knowledge and document retrieval, leaving multistep numerical calculation without a unified closed-book benchmark with independently verifiable…
+
+<!-- arxiv:2612.24509 -->
+- **[Explicit Context-Driven Development: From Vibe Coding to Verifiable Workflows in AI-Augmented Software Engineering](http://arxiv.org/abs/2612.24509v1)** （2026-12-15 / `cs.SE`） [詳細](../data/papers/2026-12-15_Explicit-Context-Driven-Development-From-Vibe-Coding-to-Verifiable-Workflows-in-AI-Augmented-Software-Engineering_2612.24509.md)
+  AI-assisted programming can accelerate delivery, but informal "vibe coding" with large language models (LLMs) often leads to context loss, architectural drift, and weak traceability.
 
 <!-- arxiv:2612.24464 -->
 - **[Unlocking Over 100 Million Brazilian Addresses: A Geocoding API and Web GIS for CNEFE](http://arxiv.org/abs/2612.24464v1)** （2026-12-15 / `cs.DB`） [詳細](../data/papers/2026-12-15_Unlocking-Over-100-Million-Brazilian-Addresses-A-Geocoding-API-and-Web-GIS-for-CNEFE_2612.24464.md)
