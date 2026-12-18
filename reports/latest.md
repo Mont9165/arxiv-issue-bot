@@ -1,77 +1,85 @@
-# arXiv デイリーサマリー — 2026-12-17
+# arXiv デイリーサマリー — 2026-12-18
 
-**新着 17 件**（UTC の収集日基準。公開日は各項目に記載）
+**新着 19 件**（UTC の収集日基準。公開日は各項目に記載）
 
 - 対象分野: `cs.DB`, `cs.SE`
 - キーワード: `semantic`, `Semantic Operators`, `database`, `DBMS`, `cardinality estimation`, `query optimization`, `large language model`
-- 主分野別: `cs.AI` 2 件、`cs.CR` 1 件、`cs.DB` 6 件、`cs.IR` 1 件、`cs.MS` 1 件、`cs.SE` 6 件
+- 主分野別: `cs.AI` 2 件、`cs.CL` 1 件、`cs.CR` 2 件、`cs.DB` 4 件、`cs.LO` 1 件、`cs.SE` 8 件、`cs.SI` 1 件
 
 各項目は原文の要旨冒頭の短い抜粋です。全文は「詳細」から読めます。
 
-<!-- arxiv:2612.26961 -->
-- **[Agent-Driven Optimization for Semantic Query Plans](http://arxiv.org/abs/2612.26961v1)** （2026-12-16 / `cs.DB`） [詳細](../data/papers/2026-12-16_Agent-Driven-Optimization-for-Semantic-Query-Plans_2612.26961.md)
-  Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets.
+<!-- arxiv:2612.29125 -->
+- **[CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](http://arxiv.org/abs/2612.29125v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_CuVerFlo-An-Agentic-Harness-for-Generating-Formally-Verified-Rust-CUDA-Kernels_2612.29125.md)
+  Rust is increasingly used to develop CUDA kernels.
 
-<!-- arxiv:2612.26703 -->
-- **[Building Better WebAssembly Decompilers with Large Language Models](http://arxiv.org/abs/2612.26703v1)** （2026-12-16 / `cs.CR`） [詳細](../data/papers/2026-12-16_Building-Better-WebAssembly-Decompilers-with-Large-Language-Models_2612.26703.md)
-  WebAssembly is becoming widely used beyond the browser, but the tools available to decompile and understand it, and therefore to recognize malicious or vulnerable modules, remain far less mature than those for native code.
+<!-- arxiv:2612.28888 -->
+- **[History-Aware and Scope-Constrained Skill Evolution for Coding Agents](http://arxiv.org/abs/2612.28888v1)** （2026-12-17 / `cs.AI`） [詳細](../data/papers/2026-12-17_History-Aware-and-Scope-Constrained-Skill-Evolution-for-Coding-Agents_2612.28888.md)
+  Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories.
 
-<!-- arxiv:2612.26424 -->
-- **[Formally Verifying Signal's Security at the Machine-Code Level](http://arxiv.org/abs/2612.26424v1)** （2026-12-16 / `cs.AI`） [詳細](../data/papers/2026-12-16_Formally-Verifying-Signal-s-Security-at-the-Machine-Code-Level_2612.26424.md)
-  Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification.
+<!-- arxiv:2612.28801 -->
+- **[Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams](http://arxiv.org/abs/2612.28801v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_Beyond-Fixed-Rubrics-An-LLM-Written-Per-Problem-Verifier-for-Math-Diagrams_2612.28801.md)
+  Large language models (LLMs) are widely used in education, and they can now draw the diagrams for mathematics problems.
 
-<!-- arxiv:2612.26419 -->
-- **[Agent-written tapeless adjoints: a rule-constrained writer-reviewer procedure for hand-style reverse-mode automatic differentiation in C++ and CUDA](http://arxiv.org/abs/2612.26419v1)** （2026-12-16 / `cs.MS`） [詳細](../data/papers/2026-12-16_Agent-written-tapeless-adjoints-a-rule-constrained-writer-reviewer-procedure-for-hand-style-reverse-mode-automatic-differentiation-in-C-and-CUDA_2612.26419.md)
-  Reverse-mode automatic differentiation is central to optimisation, inverse problems and gradient-based inference.
+<!-- arxiv:2612.28403 -->
+- **[ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio](http://arxiv.org/abs/2612.28403v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_ContextForge-On-Demand-Context-Acquisition-via-Iterative-Tool-Generation-for-Multi-Agent-Vulnerability-Detectio_2612.28403.md)
+  Accurate vulnerability detection often requires a detailed understanding of program context.
 
-<!-- arxiv:2612.26414 -->
-- **[Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications](http://arxiv.org/abs/2612.26414v1)** （2026-12-16 / `cs.SE`） [詳細](../data/papers/2026-12-16_Graph-Based-Representation-and-Similarity-Matching-of-C-Programs-with-ACSL-Specifications_2612.26414.md)
-  Reusing verification artifacts requires identifying structural and semantic similarities across programs and their specifications.
+<!-- arxiv:2612.28399 -->
+- **[Expressiveness Limits of GQL Path Patterns](http://arxiv.org/abs/2612.28399v1)** （2026-12-17 / `cs.DB`） [詳細](../data/papers/2026-12-17_Expressiveness-Limits-of-GQL-Path-Patterns_2612.28399.md)
+  Path patterns are the basic building blocks of GQL, the new ISO standard for querying property graphs.
 
-<!-- arxiv:2612.26405 -->
-- **[OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks](http://arxiv.org/abs/2612.26405v1)** （2026-12-16 / `cs.DB`） [詳細](../data/papers/2026-12-16_OPAQUE-Nets-Optimizing-Prescriptive-Analytics-Queries-with-Constrained-Neural-Networks_2612.26405.md)
-  Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems.
+<!-- arxiv:2612.28376 -->
+- **[AI-Powered Text-to-SQL System for Large Databases](http://arxiv.org/abs/2612.28376v1)** （2026-12-17 / `cs.DB`） [詳細](../data/papers/2026-12-17_AI-Powered-Text-to-SQL-System-for-Large-Databases_2612.28376.md)
+  Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making them challenging for conventional Text-to-SQL approaches.
 
-<!-- arxiv:2612.26115 -->
-- **[Resource-Compatible Elision of Speculative Value Construction for Semantic JSON Decoding](http://arxiv.org/abs/2612.26115v1)** （2026-12-16 / `cs.SE`） [詳細](../data/papers/2026-12-16_Resource-Compatible-Elision-of-Speculative-Value-Construction-for-Semantic-JSON-Decoding_2612.26115.md)
-  Large language models (LLMs) are widely used to generate JSON outputs for downstream applications.
+<!-- arxiv:2612.28332 -->
+- **[A Semantic Taxonomy of Code-Comment Inconsistencies in Smart Contracts](http://arxiv.org/abs/2612.28332v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_A-Semantic-Taxonomy-of-Code-Comment-Inconsistencies-in-Smart-Contracts_2612.28332.md)
+  In immutable blockchain environments, accurate smart contract documentation is as critical as flawless code.
 
-<!-- arxiv:2612.26013 -->
-- **[ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](http://arxiv.org/abs/2612.26013v1)** （2026-12-16 / `cs.AI`） [詳細](../data/papers/2026-12-16_ModCue-Model-Based-Failure-Attribution-for-LLM-Based-Multi-Agent-Systems_2612.26013.md)
-  In large language model (LLM)-based multi-agent systems, early errors propagate across turns before task failure.
+<!-- arxiv:2612.28245 -->
+- **[Verifiable handoff of settled research agreements across institutional and Ethereum Virtual Machine services](http://arxiv.org/abs/2612.28245v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_Verifiable-handoff-of-settled-research-agreements-across-institutional-and-Ethereum-Virtual-Machine-services_2612.28245.md)
+  When a research funding service shuts down, how can the next sponsor verify what work was agreed, whether it was completed and who was paid?
 
-<!-- arxiv:2612.25996 -->
-- **[Software Engineering 3.0: A Specification-Driven Agentic Engineering Paradigm](http://arxiv.org/abs/2612.25996v1)** （2026-12-16 / `cs.SE`） [詳細](../data/papers/2026-12-16_Software-Engineering-3-0-A-Specification-Driven-Agentic-Engineering-Paradigm_2612.25996.md)
-  Large language models (LLMs) and tool-using agents are changing software development from human-directed code production toward delegated, multi-step engineering execution.
+<!-- arxiv:2612.28153 -->
+- **[LLM-Based Automated Penetration Testing](http://arxiv.org/abs/2612.28153v1)** （2026-12-17 / `cs.CR`） [詳細](../data/papers/2026-12-17_LLM-Based-Automated-Penetration-Testing_2612.28153.md)
+  Large Language Model (LLM)-based Automated Penetration Testing (AutoPT) is growing rapidly, but its progress cannot be assessed: frameworks are architecturally heterogeneous and evaluated on incompatible testbeds, so their end-to-end…
 
-<!-- arxiv:2612.25981 -->
-- **[Scaling Commonsense Test Oracles: Automatically Mining Testing Commonsense from Mobile App Bug Reports](http://arxiv.org/abs/2612.25981v1)** （2026-12-16 / `cs.SE`） [詳細](../data/papers/2026-12-16_Scaling-Commonsense-Test-Oracles-Automatically-Mining-Testing-Commonsense-from-Mobile-App-Bug-Reports_2612.25981.md)
-  Detecting functional bugs in mobile applications remains challenging because reliable test oracles are often unavailable.
+<!-- arxiv:2612.28108 -->
+- **[A Framework for Transactional Processing of Edits in Multi-Model Environments with Consistency](http://arxiv.org/abs/2612.28108v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_A-Framework-for-Transactional-Processing-of-Edits-in-Multi-Model-Environments-with-Consistency_2612.28108.md)
+  Modern cyber-physical systems are developed using multiple models that cover different aspects and have overlapping semantics.
 
-<!-- arxiv:2612.25885 -->
-- **[Foundations of State Replication Without a Change Log](http://arxiv.org/abs/2612.25885v1)** （2026-12-16 / `cs.DB`） [詳細](../data/papers/2026-12-16_Foundations-of-State-Replication-Without-a-Change-Log_2612.25885.md)
-  Applications routinely keep search indexes, caches and analytical replicas synchronized with a live primary data source.
+<!-- arxiv:2612.27775 -->
+- **[On Block Disjunctions of Dependence Atoms](http://arxiv.org/abs/2612.27775v1)** （2026-12-17 / `cs.LO`） [詳細](../data/papers/2026-12-17_On-Block-Disjunctions-of-Dependence-Atoms_2612.27775.md)
+  Dependence logic is a formalism for reasoning about notions of dependence and independence encountered in different areas of science.
 
-<!-- arxiv:2612.25811 -->
-- **[TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes](http://arxiv.org/abs/2612.25811v1)** （2026-12-16 / `cs.DB`） [詳細](../data/papers/2026-12-16_TIDAL-Query-Adaptive-Edge-Reweighting-for-Multi-Dataset-Retrieval-in-Data-Lakes_2612.25811.md)
-  The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge.
+<!-- arxiv:2612.27673 -->
+- **[Reducing Communication and Comparisons in Block Nested-Loop Join](http://arxiv.org/abs/2612.27673v1)** （2026-12-17 / `cs.DB`） [詳細](../data/papers/2026-12-17_Reducing-Communication-and-Comparisons-in-Block-Nested-Loop-Join_2612.27673.md)
+  Database management systems (DBMSs) use block nested-loop join (BNLJ) as a general fallback for arbitrary predicates when a specialized join algorithm or suitable index is unavailable.
 
-<!-- arxiv:2612.25710 -->
-- **[Helios: A Fast, Fresh, and Fault-Tolerant MySQL-Compatible HTAP System](http://arxiv.org/abs/2612.25710v1)** （2026-12-16 / `cs.DB`） [詳細](../data/papers/2026-12-16_Helios-A-Fast-Fresh-and-Fault-Tolerant-MySQL-Compatible-HTAP-System_2612.25710.md)
-  A hybrid transactional/analytical processing (HTAP) system should scale both transactions and analytics, keep both strictly serializable, make committed updates visible to subsequent analytics, and remain compatible with a widely used DBMS.
+<!-- arxiv:2612.28507 -->
+- **[One Intent, Many Machines: Context-Grounded, Closed-Loop LLM Orchestration of Heterogeneous Endpoint Fleets Through AI-Free Agents](http://arxiv.org/abs/2612.28507v1)** （2026-12-16 / `cs.SE`） [詳細](../data/papers/2026-12-16_One-Intent-Many-Machines-Context-Grounded-Closed-Loop-LLM-Orchestration-of-Heterogeneous-Endpoint-Fleets-Through-AI-Free-Agents_2612.28507.md)
+  Operators of real fleets think in intents, such as "which machines cannot take the monitoring-agent update, and fix the ones that can." Their tools think in scripts written for one operating system, one shell and one assumed state.
 
-<!-- arxiv:2612.25564 -->
-- **[Analogical Reasoning Between Concept Lattices for Safety-Critical Knowledge Transfer](http://arxiv.org/abs/2612.25564v1)** （2026-12-15 / `cs.IR`） [詳細](../data/papers/2026-12-15_Analogical-Reasoning-Between-Concept-Lattices-for-Safety-Critical-Knowledge-Transfer_2612.25564.md)
-  Maintenance and certification processes for cyber-physical systems have relied on knowledge encoded in natural language standards and operating procedures.
+<!-- arxiv:2612.27619 -->
+- **[MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization](http://arxiv.org/abs/2612.27619v1)** （2026-12-16 / `cs.AI`） [詳細](../data/papers/2026-12-16_MDOBench-A-Coding-Benchmark-for-Multidisciplinary-Design-Optimization_2612.27619.md)
+  Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines.
 
-<!-- arxiv:2612.25349 -->
-- **[Decision Models for Continuous Semantic Queries in VectraFlow-D](http://arxiv.org/abs/2612.25349v1)** （2026-12-15 / `cs.DB`） [詳細](../data/papers/2026-12-15_Decision-Models-for-Continuous-Semantic-Queries-in-VectraFlow-D_2612.25349.md)
-  Continuous semantic queries repeatedly evaluate natural-language conditions over arriving records.
+<!-- arxiv:2612.27607 -->
+- **[ECHO: Preserving, Unifying, and Exploring Humanity's Online History](http://arxiv.org/abs/2612.27607v1)** （2026-12-16 / `cs.SI`） [詳細](../data/papers/2026-12-16_ECHO-Preserving-Unifying-and-Exploring-Humanity-s-Online-History_2612.27607.md)
+  The growing inaccessibility of social media data driven by API paywalling, legal restrictions, and platform decomposition has created a critical gap in the reproducibility of social media research.
 
-<!-- arxiv:2612.25276 -->
-- **[Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks](http://arxiv.org/abs/2612.25276v1)** （2026-12-15 / `cs.SE`） [詳細](../data/papers/2026-12-15_Red-Teaming-the-Grader-Mutation-Validated-Constraint-Checking-for-Tool-Agent-Benchmarks_2612.25276.md)
-  A benchmark grader is a verifier: every reported success is a claim the grader certified.
+<!-- arxiv:2612.27584 -->
+- **[SysWeaver: Mining User-space Utilities for Kernel Fuzzing](http://arxiv.org/abs/2612.27584v1)** （2026-12-16 / `cs.CR`） [詳細](../data/papers/2026-12-16_SysWeaver-Mining-User-space-Utilities-for-Kernel-Fuzzing_2612.27584.md)
+  Kernel subsystems are inherently stateful, and traversing their state machines often requires well-formed syscall sequences that satisfy complex temporal and relational constraints.
 
-<!-- arxiv:2612.25272 -->
-- **[Talking in Code: A Systematic Review of Human-LLM Conversation in Writing and Reviewing Code](http://arxiv.org/abs/2612.25272v1)** （2026-12-15 / `cs.SE`） [詳細](../data/papers/2026-12-15_Talking-in-Code-A-Systematic-Review-of-Human-LLM-Conversation-in-Writing-and-Reviewing-Code_2612.25272.md)
-  Natural language conversation has become a working interface to source code: developers now instruct, steer, and correct large language models in chat panels, editors, pull requests, and agent consoles.
+<!-- arxiv:2612.27548 -->
+- **[Discovering Open Source Software for Social Good with LLM Agents: A Curated Dataset](http://arxiv.org/abs/2612.27548v1)** （2026-12-16 / `cs.SE`） [詳細](../data/papers/2026-12-16_Discovering-Open-Source-Software-for-Social-Good-with-LLM-Agents-A-Curated-Dataset_2612.27548.md)
+  Open Source Software for Social Good (OSS4SG) projects address societal challenges such as healthcare, education, and community safety.
+
+<!-- arxiv:2612.27532 -->
+- **[Penro Loop: The Endless Ascent Inside a Finite Context Window](http://arxiv.org/abs/2612.27532v1)** （2026-12-16 / `cs.CL`） [詳細](../data/papers/2026-12-16_Penro-Loop-The-Endless-Ascent-Inside-a-Finite-Context-Window_2612.27532.md)
+  In a standard agent loop, context grows continuously as a task progresses.
+
+<!-- arxiv:2612.27524 -->
+- **[Optimal Optimization of Optimal Joins](http://arxiv.org/abs/2612.27524v1)** （2026-12-16 / `cs.DB`） [詳細](../data/papers/2026-12-16_Optimal-Optimization-of-Optimal-Joins_2612.27524.md)
+  There has been renewed interest in instance-optimal join algorithms for acyclic queries, as well as efforts to make them more practical.
