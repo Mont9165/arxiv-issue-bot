@@ -1,69 +1,105 @@
-# arXiv デイリーサマリー — 2026-12-21
+# arXiv デイリーサマリー — 2026-12-22
 
-**新着 15 件**（UTC の収集日基準。公開日は各項目に記載）
+**新着 24 件**（UTC の収集日基準。公開日は各項目に記載）
 
 - 対象分野: `cs.DB`, `cs.SE`
 - キーワード: `semantic`, `Semantic Operators`, `database`, `DBMS`, `cardinality estimation`, `query optimization`, `large language model`
-- 主分野別: `cs.AI` 1 件、`cs.CL` 1 件、`cs.CR` 2 件、`cs.DB` 6 件、`cs.DC` 1 件、`cs.SE` 4 件
+- 主分野別: `cs.AI` 1 件、`cs.CL` 1 件、`cs.CV` 1 件、`cs.CY` 1 件、`cs.DB` 9 件、`cs.DL` 1 件、`cs.LG` 2 件、`cs.MA` 1 件、`cs.SE` 7 件
 
 各項目は原文の要旨冒頭の短い抜粋です。全文は「詳細」から読めます。
 
-<!-- arxiv:2612.31350 -->
-- **[Tracing Semantic Table Annotations at Scale with MammoTab 2026](http://arxiv.org/abs/2612.31350v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_Tracing-Semantic-Table-Annotations-at-Scale-with-MammoTab-2026_2612.31350.md)
-  We present MammoTab 2026 (v3.0 alpha), a dataset of 1,640,075 English Wikipedia tables for semantic table interpretation.
+<!-- arxiv:2612.35488 -->
+- **[LLM Agents Can Beat Commercial EDA Tool from Scratch](http://arxiv.org/abs/2612.35488v1)** （2026-12-21 / `cs.LG`） [詳細](../data/papers/2026-12-21_LLM-Agents-Can-Beat-Commercial-EDA-Tool-from-Scratch_2612.35488.md)
+  In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA).
 
-<!-- arxiv:2612.31030 -->
-- **[Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](http://arxiv.org/abs/2612.31030v1)** （2026-12-18 / `cs.AI`） [詳細](../data/papers/2026-12-18_Syxplain-A-language-model-agent-system-for-interpretable-equation-discovery-with-symbolic-regression_2612.31030.md)
-  Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data.
+<!-- arxiv:2612.35274 -->
+- **[Federated Multi-Relational Data Synthesis with Differential Privacy](http://arxiv.org/abs/2612.35274v1)** （2026-12-21 / `cs.DB`） [詳細](../data/papers/2026-12-21_Federated-Multi-Relational-Data-Synthesis-with-Differential-Privacy_2612.35274.md)
+  Traditional differentially private data synthesis algorithms predominantly assume centralized access to the protected data.
 
-<!-- arxiv:2612.31027 -->
-- **[PG-SB: Benchmarking Schema Discovery for Property Graphs](http://arxiv.org/abs/2612.31027v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_PG-SB-Benchmarking-Schema-Discovery-for-Property-Graphs_2612.31027.md)
-  Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management.
+<!-- arxiv:2612.35176 -->
+- **[What Passing Tests Fail to Reveal About Automated C-to-Rust Translation](http://arxiv.org/abs/2612.35176v1)** （2026-12-21 / `cs.SE`） [詳細](../data/papers/2026-12-21_What-Passing-Tests-Fail-to-Reveal-About-Automated-C-to-Rust-Translation_2612.35176.md)
+  Migrating legacy C code to Rust aims to improve software safety while preserving program behavior.
 
-<!-- arxiv:2612.30917 -->
-- **[Beyond AI for Software Engineering: When Agent Skills Leave the Codebase](http://arxiv.org/abs/2612.30917v1)** （2026-12-18 / `cs.SE`） [詳細](../data/papers/2026-12-18_Beyond-AI-for-Software-Engineering-When-Agent-Skills-Leave-the-Codebase_2612.30917.md)
-  Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natural-language instruction files that tell an agent what to do and when.
+<!-- arxiv:2612.35121 -->
+- **[BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases](http://arxiv.org/abs/2612.35121v1)** （2026-12-21 / `cs.DB`） [詳細](../data/papers/2026-12-21_BranchMem-A-Shared-Page-Pool-for-Efficient-Reads-in-Branching-Databases_2612.35121.md)
+  LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage.
 
-<!-- arxiv:2612.30539 -->
-- **[Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation](http://arxiv.org/abs/2612.30539v1)** （2026-12-18 / `cs.SE`） [詳細](../data/papers/2026-12-18_Porting-a-Production-CFD-Code-from-Fortran-to-C-Using-a-Self-Hosted-LLM-with-Bitwise-Validation_2612.30539.md)
-  We report a case study of porting a real-world computational fluid dynamics (CFD) code with approximately 110,000 lines of Fortran to C++ using a self-hosted large language model (LLM).
+<!-- arxiv:2612.34920 -->
+- **[Broken Promises: Agent Abuse in the ERC-8004 Ecosystem](http://arxiv.org/abs/2612.34920v1)** （2026-12-21 / `cs.MA`） [詳細](../data/papers/2026-12-21_Broken-Promises-Agent-Abuse-in-the-ERC-8004-Ecosystem_2612.34920.md)
+  Large language models have enabled autonomous agents that can use tools, complete tasks, and interact with other agents with limited human supervision.
 
-<!-- arxiv:2612.30531 -->
-- **[Matrix query languages for graph analytics](http://arxiv.org/abs/2612.30531v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_Matrix-query-languages-for-graph-analytics_2612.30531.md)
-  Data scientists often rely on operations from linear algebra to analyze large graphs.
+<!-- arxiv:2612.34677 -->
+- **[Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection](http://arxiv.org/abs/2612.34677v1)** （2026-12-21 / `cs.SE`） [詳細](../data/papers/2026-12-21_Hybrid-Semantic-Structural-Retrieval-for-In-Context-Learning-in-LLM-Based-Software-Vulnerability-Detection_2612.34677.md)
+  Software vulnerabilities pose a significant security risk, and large language models (LLMs) have shown promise for detecting them.
 
-<!-- arxiv:2612.30514 -->
-- **[Fitting Conjunctive Queries under Bag Semantics](http://arxiv.org/abs/2612.30514v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_Fitting-Conjunctive-Queries-under-Bag-Semantics_2612.30514.md)
-  The fitting problem for database queries is a fundamental reverse engineering task: it asks whether given data examples can be explained by a query.
+<!-- arxiv:2612.34652 -->
+- **[QuickQuery: A Distributed SQL Engine on Serverless Functions](http://arxiv.org/abs/2612.34652v1)** （2026-12-21 / `cs.DB`） [詳細](../data/papers/2026-12-21_QuickQuery-A-Distributed-SQL-Engine-on-Serverless-Functions_2612.34652.md)
+  Analytical SQL over cloud object storage runs on a cluster of virtual machines, billed even when idle, or on Amazon Athena, billed for the bytes that each query reads.
 
-<!-- arxiv:2612.30482 -->
-- **[Managing Per-Thread State in C++ Across Threading APIs and Implementations: An Experimental Study and Guidelines](http://arxiv.org/abs/2612.30482v1)** （2026-12-18 / `cs.DC`） [詳細](../data/papers/2026-12-18_Managing-Per-Thread-State-in-C-Across-Threading-APIs-and-Implementations-An-Experimental-Study-and-Guidelines_2612.30482.md)
-  Libraries used by multithreaded programs often keep per-thread state in threads created by the program.
+<!-- arxiv:2612.34638 -->
+- **[A Generative and CI-Oriented Approach to Code Impact Analysis for Database Schema Evolution](http://arxiv.org/abs/2612.34638v1)** （2026-12-21 / `cs.SE`） [詳細](../data/papers/2026-12-21_A-Generative-and-CI-Oriented-Approach-to-Code-Impact-Analysis-for-Database-Schema-Evolution_2612.34638.md)
+  Database schema evolution may require corresponding changes to application code.
 
-<!-- arxiv:2612.30466 -->
-- **[Tell me about your data Data profiling with EDaM](http://arxiv.org/abs/2612.30466v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_Tell-me-about-your-data-Data-profiling-with-EDaM_2612.30466.md)
-  Data profiles have been developed to provide an abstract overview of the characteristics of datasets.
+<!-- arxiv:2612.34530 -->
+- **[Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning](http://arxiv.org/abs/2612.34530v1)** （2026-12-21 / `cs.SE`） [詳細](../data/papers/2026-12-21_Specializing-Language-Models-for-EPANET-Coding-through-Synthetic-Data-Generation-and-Fine-Tuning_2612.34530.md)
+  Generative and agentic artificial intelligence is transforming system operation and management across engineering domains, enabling natural-language interaction, automated workflows, and decision support.
 
-<!-- arxiv:2612.30344 -->
-- **[Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces](http://arxiv.org/abs/2612.30344v1)** （2026-12-18 / `cs.CL`） [詳細](../data/papers/2026-12-18_Same-Question-Different-Fault-Testing-Agent-Failure-Attribution-on-Matched-Traces_2612.30344.md)
-  Can a large language model locate an injected fault when its position varies across attempts at the same task?
+<!-- arxiv:2612.34500 -->
+- **[BiblioVALOR: Bibliometric Data Cleaning, Analysis, and Interpretation with Built-In Validation in the Web Browser](http://arxiv.org/abs/2612.34500v1)** （2026-12-21 / `cs.DL`） [詳細](../data/papers/2026-12-21_BiblioVALOR-Bibliometric-Data-Cleaning-Analysis-and-Interpretation-with-Built-In-Validation-in-the-Web-Browser_2612.34500.md)
+  Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used.
 
-<!-- arxiv:2612.30153 -->
-- **[Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents](http://arxiv.org/abs/2612.30153v1)** （2026-12-18 / `cs.CR`） [詳細](../data/papers/2026-12-18_Who-Holds-the-Wallet-A-Multivocal-Review-of-Authorization-and-Recovery-Disclosures-in-Transactional-AI-Agents_2612.30153.md)
-  Context: AI agents now prepare purchases, initiate payments, issue refunds and change travel bookings.
+<!-- arxiv:2612.34248 -->
+- **[OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs](http://arxiv.org/abs/2612.34248v1)** （2026-12-21 / `cs.CL`） [詳細](../data/papers/2026-12-21_OGen-Ontology-Grounded-Generative-UI-in-Enterprise-Design-Systems-via-Knowledge-Graphs_2612.34248.md)
+  For enterprises to adopt Generative UI, generated interfaces must consistently adhere to their design systems.
 
-<!-- arxiv:2612.30078 -->
-- **[From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval](http://arxiv.org/abs/2612.30078v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_From-Search-Knobs-to-Workload-Depth-Workload-Calibrated-ANNS-Evaluation-for-Cross-Modal-Retrieval_2612.30078.md)
-  Approximate Nearest Neighbor Search (ANNS) benchmarks commonly compare indexes at fixed small retrieval depths such as K=10 or K=100.
+<!-- arxiv:2612.34216 -->
+- **[A Dual-loop Agentic Framework for Automated Generation of Industrial FBD Programs](http://arxiv.org/abs/2612.34216v1)** （2026-12-21 / `cs.SE`） [詳細](../data/papers/2026-12-21_A-Dual-loop-Agentic-Framework-for-Automated-Generation-of-Industrial-FBD-Programs_2612.34216.md)
+  Large language models (LLMs) are increasingly applied to programmable logic controller (PLC) programming, yet existing work focuses almost exclusively on textual Structured Text (ST).
 
-<!-- arxiv:2612.29679 -->
-- **[RYA: Doubly Oblivious Distributed Data Analytics](http://arxiv.org/abs/2612.29679v1)** （2026-12-17 / `cs.CR`） [詳細](../data/papers/2026-12-17_RYA-Doubly-Oblivious-Distributed-Data-Analytics_2612.29679.md)
-  Distributed data analytics over large databases is often outsourced to cloud services for scalability.
+<!-- arxiv:2612.34198 -->
+- **[When Specifications Are Only Partially Formalized: Towards Reliable Clinical Reasoning](http://arxiv.org/abs/2612.34198v1)** （2026-12-21 / `cs.CV`） [詳細](../data/papers/2026-12-21_When-Specifications-Are-Only-Partially-Formalized-Towards-Reliable-Clinical-Reasoning_2612.34198.md)
+  Modern coding agents succeed when their environments provide reliable, machine-checkable feedback that can constrain model behavior.
 
-<!-- arxiv:2612.29676 -->
-- **[Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases](http://arxiv.org/abs/2612.29676v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_Newer-Models-Same-Mistakes-Measuring-Package-Hallucination-Across-Successive-Language-Model-Releases_2612.29676.md)
-  Developers are increasingly relying on large language models (LLMs) to generate code.
+<!-- arxiv:2612.34103 -->
+- **[Thinking More, Fixing Less? Experiences from Using SocratesLLM in SE Education](http://arxiv.org/abs/2612.34103v1)** （2026-12-21 / `cs.SE`） [詳細](../data/papers/2026-12-21_Thinking-More-Fixing-Less-Experiences-from-Using-SocratesLLM-in-SE-Education_2612.34103.md)
+  Software engineering (SE) educators are seeking to understand how to help students properly engage with Large Language Model (LLM)-based tools while supporting programming skills and critical thinking development.
 
-<!-- arxiv:2612.29548 -->
-- **[Differential Conformance Testing for Semantic Layer Resolution Across Data Catalogs (lookml-conformance)](http://arxiv.org/abs/2612.29548v1)** （2026-12-17 / `cs.SE`） [詳細](../data/papers/2026-12-17_Differential-Conformance-Testing-for-Semantic-Layer-Resolution-Across-Data-Catalogs-lookml-conformance_2612.29548.md)
-  Metadata catalogs and orchestrators such as OpenMetadata, DataHub, and Dagster parse Looker's LookML repositories offline to build warehouse-to-dashboard lineage.
+<!-- arxiv:2612.34047 -->
+- **[Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](http://arxiv.org/abs/2612.34047v1)** （2026-12-21 / `cs.SE`） [詳細](../data/papers/2026-12-21_Do-LLMs-and-Coding-Agents-Know-What-to-Ignore-An-Empirical-Study-of-Restricted-and-Outdated-Information_2612.34047.md)
+  Large Language Models (LLMs) and coding agents increasingly operate in software engineering environments containing contextual artifacts such as test suites, execution traces, and intermediate outputs.
+
+<!-- arxiv:2612.33656 -->
+- **[Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](http://arxiv.org/abs/2612.33656v1)** （2026-12-20 / `cs.AI`） [詳細](../data/papers/2026-12-20_Hidden-Positives-Why-Code-Retrieval-Benchmarks-Underestimate-Model-Quality_2612.33656.md)
+  Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model…
+
+<!-- arxiv:2612.33636 -->
+- **[LLM-Guided Factor Evolution via Fertility-Aware Selection and Structured Program Variation](http://arxiv.org/abs/2612.33636v1)** （2026-12-20 / `cs.LG`） [詳細](../data/papers/2026-12-20_LLM-Guided-Factor-Evolution-via-Fertility-Aware-Selection-and-Structured-Program-Variation_2612.33636.md)
+  Large language models can discover alpha factors by translating financial hypotheses into executable programs and revising them under evaluation feedback.
+
+<!-- arxiv:2612.33421 -->
+- **[Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)](http://arxiv.org/abs/2612.33421v1)** （2026-12-20 / `cs.DB`） [詳細](../data/papers/2026-12-20_Large-scale-Unified-Integration-and-Structural-Archive-of-Solid-State-Electrolyte-Databases-Enabled-by-Retrieval-Augmented-Generation-RAG_2612.33421.md)
+  The development of solid-state electrolytes (SSEs) is increasingly driven by data-centric screening and machine-learning approaches, yet the experimental conductivity record remains difficult to reuse at scale because it is fragmented and…
+
+<!-- arxiv:2612.33121 -->
+- **[Diophantus Strikes Back: Undecidability of Bag Containment](http://arxiv.org/abs/2612.33121v1)** （2026-12-20 / `cs.DB`） [詳細](../data/papers/2026-12-20_Diophantus-Strikes-Back-Undecidability-of-Bag-Containment_2612.33121.md)
+  Under bag semantics, a conjunctive query (CQ) is contained in another if, on every finite database instance, each answer occurs at least as many times in the containing query as in the containee.
+
+<!-- arxiv:2612.33105 -->
+- **[Many Cardinalities, One Sketch: Continuous Estimation for Temporal Kernels](http://arxiv.org/abs/2612.33105v1)** （2026-12-20 / `cs.DB`） [詳細](../data/papers/2026-12-20_Many-Cardinalities-One-Sketch-Continuous-Estimation-for-Temporal-Kernels_2612.33105.md)
+  Real-time stream processing demands tracking the distinct cardinality of events across complex, time-weighted profiles, including sliding windows.
+
+<!-- arxiv:2612.32258 -->
+- **[Exploitation-Aware Statistics Selection for Cardinality Estimation](http://arxiv.org/abs/2612.32258v1)** （2026-12-19 / `cs.DB`） [詳細](../data/papers/2026-12-19_Exploitation-Aware-Statistics-Selection-for-Cardinality-Estimation_2612.32258.md)
+  A statistics advisor chooses which multivariate statistics to maintain.
+
+<!-- arxiv:2612.31738 -->
+- **[pricu: a Python interface to harmonized intensive care data](http://arxiv.org/abs/2612.31738v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_pricu-a-Python-interface-to-harmonized-intensive-care-data_2612.31738.md)
+  pricu is an independent Python implementation of the concept engine of the R package ricu on the Polars data frame library.
+
+<!-- arxiv:2612.31687 -->
+- **[Spatiotemporal cultural scenes indicators for the United States from Google Places data](http://arxiv.org/abs/2612.31687v1)** （2026-12-18 / `cs.CY`） [詳細](../data/papers/2026-12-18_Spatiotemporal-cultural-scenes-indicators-for-the-United-States-from-Google-Places-data_2612.31687.md)
+  Point-of-interest (POI) data from location-based platforms are widely used to study cities but typically describe amenities rather than their cultural meanings.
+
+<!-- arxiv:2612.31443 -->
+- **[Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs](http://arxiv.org/abs/2612.31443v1)** （2026-12-18 / `cs.DB`） [詳細](../data/papers/2026-12-18_Policy-Constrained-Query-Placement-at-the-Edge-A-Catalog-Architecture-Complexity-Analysis-and-Latency-Trade-Offs_2612.31443.md)
+  Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity.
