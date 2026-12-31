@@ -1,65 +1,45 @@
-# arXiv デイリーサマリー — 2026-12-30
+# arXiv デイリーサマリー — 2026-12-31
 
-**新着 14 件**（UTC の収集日基準。公開日は各項目に記載）
+**新着 9 件**（UTC の収集日基準。公開日は各項目に記載）
 
 - 対象分野: `cs.DB`, `cs.SE`
 - キーワード: `semantic`, `Semantic Operators`, `database`, `DBMS`, `cardinality estimation`, `query optimization`, `large language model`
-- 主分野別: `cs.AI` 2 件、`cs.CL` 2 件、`cs.CR` 1 件、`cs.DB` 3 件、`cs.DC` 1 件、`cs.PL` 1 件、`cs.SE` 4 件
+- 主分野別: `cs.AI` 2 件、`cs.CL` 1 件、`cs.DB` 1 件、`cs.SE` 5 件
 
 各項目は原文の要旨冒頭の短い抜粋です。全文は「詳細」から読めます。
 
-<!-- arxiv:2612.47034 -->
-- **[LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models](http://arxiv.org/abs/2612.47034v1)** （2026-12-29 / `cs.CR`） [詳細](../data/papers/2026-12-29_LoRA-Fine-Tuning-of-Small-Language-Models-for-CWE-Aware-Software-Vulnerability-Detection-A-Comparative-Study-of-Four-Instruction-Tuned-Models_2612.47034.md)
-  Software vulnerability detection at function level remains a high-value but unreliable target for deep learning, and large language models that improve accuracy are often too costly or too slow for CI/CD pipelines, on-premise audits, or…
+<!-- arxiv:2612.49042 -->
+- **[Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](http://arxiv.org/abs/2612.49042v1)** （2026-12-30 / `cs.CL`） [詳細](../data/papers/2026-12-30_Asking-or-Confirming-How-People-and-Simulated-Users-Answer-AI-Agents-Clarifying-Questions_2612.49042.md)
+  AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified.
 
-<!-- arxiv:2612.47003 -->
-- **[Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment](http://arxiv.org/abs/2612.47003v1)** （2026-12-29 / `cs.DC`） [詳細](../data/papers/2026-12-29_Parallel-Jellyfish-Merkle-Tree-Construction-and-Storage-for-Blockchain-State-Commitment_2612.47003.md)
-  Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and faster virtual machines.
+<!-- arxiv:2612.48808 -->
+- **[NL2QConfig: Translating Non-Functional Requirements into Quantum Settings](http://arxiv.org/abs/2612.48808v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_NL2QConfig-Translating-Non-Functional-Requirements-into-Quantum-Settings_2612.48808.md)
+  Quantum programs can execute successfully yet consume unnecessary resources or deliver insufficient sampling precision.
 
-<!-- arxiv:2612.46986 -->
-- **[TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution](http://arxiv.org/abs/2612.46986v1)** （2026-12-29 / `cs.SE`） [詳細](../data/papers/2026-12-29_TUIBench-A-Reproducible-Benchmark-for-Textual-User-Interface-Issue-Resolution_2612.46986.md)
-  Textual user interfaces (TUIs) have become an increasingly important interaction layer in modern developer workflows, especially as large language model (LLM)-based coding agents operate through terminal-native interfaces.
+<!-- arxiv:2612.48244 -->
+- **[An Empirical Study of Architectural Violation Detection: The Effects of Rule Semantics, Finding Attribution, and Configuration Sensitivity](http://arxiv.org/abs/2612.48244v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_An-Empirical-Study-of-Architectural-Violation-Detection-The-Effects-of-Rule-Semantics-Finding-Attribution-and-Configuration-Sensitivity_2612.48244.md)
+  Evaluating static architecture-conformance tools is often circular because no independent ground truth identifies violations of the intended architecture.
 
-<!-- arxiv:2612.46899 -->
-- **[Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems](http://arxiv.org/abs/2612.46899v1)** （2026-12-29 / `cs.AI`） [詳細](../data/papers/2026-12-29_Safe-in-Words-Not-in-Deeds-Measuring-the-Stated-to-Enacted-Safety-Gap-in-Agentic-Systems_2612.46899.md)
-  As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important.
+<!-- arxiv:2612.47890 -->
+- **[Mutation-Guided Hallucination Repair in Large Language Models](http://arxiv.org/abs/2612.47890v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_Mutation-Guided-Hallucination-Repair-in-Large-Language-Models_2612.47890.md)
+  Large language models (LLMs) can produce plausible but incorrect answers and code.
 
-<!-- arxiv:2612.46586 -->
-- **[Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem](http://arxiv.org/abs/2612.46586v1)** （2026-12-29 / `cs.SE`） [詳細](../data/papers/2026-12-29_Beyond-SDK-Upgrades-Migration-Responses-and-Protocol-Support-in-the-MCP-Ecosystem_2612.46586.md)
-  The Model Context Protocol (MCP) connects applications built on large language models to external tools and data.
+<!-- arxiv:2612.47759 -->
+- **[SQLAct: SQL as the Action Space for Web Agents](http://arxiv.org/abs/2612.47759v1)** （2026-12-30 / `cs.AI`） [詳細](../data/papers/2026-12-30_SQLAct-SQL-as-the-Action-Space-for-Web-Agents_2612.47759.md)
+  LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs.
 
-<!-- arxiv:2612.46474 -->
-- **[A Tractable Circuit Map For Join Queries](http://arxiv.org/abs/2612.46474v1)** （2026-12-29 / `cs.DB`） [詳細](../data/papers/2026-12-29_A-Tractable-Circuit-Map-For-Join-Queries_2612.46474.md)
-  One of the most fundamental tasks in database theory is evaluating join queries.
+<!-- arxiv:2612.47733 -->
+- **[From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis](http://arxiv.org/abs/2612.47733v1)** （2026-12-30 / `cs.DB`） [詳細](../data/papers/2026-12-30_From-Next-Steps-to-Destinations-Anticipating-Analytical-Interest-in-Exploratory-Data-Analysis_2612.47733.md)
+  Exploratory data analysis (EDA) is rarely aimless.
 
-<!-- arxiv:2612.46143 -->
-- **[An Agent-Based Pipeline for Generating BDD Test Scenarios](http://arxiv.org/abs/2612.46143v1)** （2026-12-29 / `cs.SE`） [詳細](../data/papers/2026-12-29_An-Agent-Based-Pipeline-for-Generating-BDD-Test-Scenarios_2612.46143.md)
-  Testing small Uncrewed Aerial Systems (sUAS) before deployment requires covering a wide range of operational scenarios, diverse hardware, and environmental conditions.
+<!-- arxiv:2612.47646 -->
+- **[Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems](http://arxiv.org/abs/2612.47646v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_Claims-Are-Not-Evidence-How-the-Grade-of-Evidence-Shapes-Repair-Learning-and-Monitoring-in-LLM-Agent-Systems_2612.47646.md)
+  A migration agent may report success when PostgreSQL executes the converted code.
 
-<!-- arxiv:2612.46034 -->
-- **[How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents](http://arxiv.org/abs/2612.46034v1)** （2026-12-29 / `cs.CL`） [詳細](../data/papers/2026-12-29_How-the-storage-format-of-methylation-knowledge-affects-the-accuracy-and-efficiency-of-AI-agents_2612.46034.md)
-  AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured.
+<!-- arxiv:2612.47558 -->
+- **[Semantic Conflicts in Web Forms: Robustness Testing for Data-Minimizing Web Agents](http://arxiv.org/abs/2612.47558v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_Semantic-Conflicts-in-Web-Forms-Robustness-Testing-for-Data-Minimizing-Web-Agents_2612.47558.md)
+  Web agents rely on web-form semantics to determine what personal information to disclose.
 
-<!-- arxiv:2612.46011 -->
-- **[Meaningful Probabilistic Data Deletion Under Dependencies](http://arxiv.org/abs/2612.46011v1)** （2026-12-29 / `cs.DB`） [詳細](../data/papers/2026-12-29_Meaningful-Probabilistic-Data-Deletion-Under-Dependencies_2612.46011.md)
-  Deleting a sensitive value does not prevent its re-inference from retained data through dependencies.
-
-<!-- arxiv:2612.45906 -->
-- **[HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents](http://arxiv.org/abs/2612.45906v1)** （2026-12-29 / `cs.AI`） [詳細](../data/papers/2026-12-29_HistBound-Checking-and-Enforcing-Authorization-History-Scopes-for-Persistent-LLM-Agents_2612.45906.md)
-  Persistent large language model (LLM) agents execute consequential tool-driven actions across tasks, runtime sessions, worker handoffs, and process failures.
-
-<!-- arxiv:2612.45887 -->
-- **[Code Change Intent Prediction: A Comparative and Instance Space Analysis of Large Language Models](http://arxiv.org/abs/2612.45887v1)** （2026-12-29 / `cs.SE`） [詳細](../data/papers/2026-12-29_Code-Change-Intent-Prediction-A-Comparative-and-Instance-Space-Analysis-of-Large-Language-Models_2612.45887.md)
-  Source code evolves through changes that fix defects, add features, refactor code, or improve performance.
-
-<!-- arxiv:2612.45866 -->
-- **[MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories](http://arxiv.org/abs/2612.45866v1)** （2026-12-29 / `cs.CL`） [詳細](../data/papers/2026-12-29_MISROUTE-Calibrated-Evaluation-of-User-Conditioned-Tool-Use-Trajectories_2612.45866.md)
-  Tool-using agents can achieve equivalent outcomes through different tool-call routes, making process-level evaluation complementary to outcome scoring.
-
-<!-- arxiv:2612.46677 -->
-- **[Understanding Optimization Bugs Across GCC and LLVM: An Empirical Study of Failures and Reproducibility](http://arxiv.org/abs/2612.46677v1)** （2026-12-28 / `cs.PL`） [詳細](../data/papers/2026-12-28_Understanding-Optimization-Bugs-Across-GCC-and-LLVM-An-Empirical-Study-of-Failures-and-Reproducibility_2612.46677.md)
-  Modern compilers rely on increasingly complex optimization pipelines to improve program performance while preserving program semantics.
-
-<!-- arxiv:2612.45476 -->
-- **[Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents](http://arxiv.org/abs/2612.45476v1)** （2026-12-28 / `cs.DB`） [詳細](../data/papers/2026-12-28_Zeta-One-Log-Many-Consumers----A-Database-Family-Built-for-AI-Agents_2612.45476.md)
-  AI agents are becoming a new kind of database user.
+<!-- arxiv:2612.47351 -->
+- **[QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](http://arxiv.org/abs/2612.47351v1)** （2026-12-29 / `cs.AI`） [詳細](../data/papers/2026-12-29_QuRepair-Diagnosis-Guided-LLM-Repair-for-Multi-Framework-Quantum-Software_2612.47351.md)
+  Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks.
