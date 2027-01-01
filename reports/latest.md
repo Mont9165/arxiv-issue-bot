@@ -1,45 +1,41 @@
-# arXiv デイリーサマリー — 2026-12-31
+# arXiv デイリーサマリー — 2027-01-01
 
-**新着 9 件**（UTC の収集日基準。公開日は各項目に記載）
+**新着 8 件**（UTC の収集日基準。公開日は各項目に記載）
 
 - 対象分野: `cs.DB`, `cs.SE`
 - キーワード: `semantic`, `Semantic Operators`, `database`, `DBMS`, `cardinality estimation`, `query optimization`, `large language model`
-- 主分野別: `cs.AI` 2 件、`cs.CL` 1 件、`cs.DB` 1 件、`cs.SE` 5 件
+- 主分野別: `cs.DB` 4 件、`cs.SE` 4 件
 
 各項目は原文の要旨冒頭の短い抜粋です。全文は「詳細」から読めます。
 
-<!-- arxiv:2612.49042 -->
-- **[Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](http://arxiv.org/abs/2612.49042v1)** （2026-12-30 / `cs.CL`） [詳細](../data/papers/2026-12-30_Asking-or-Confirming-How-People-and-Simulated-Users-Answer-AI-Agents-Clarifying-Questions_2612.49042.md)
-  AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified.
+<!-- arxiv:2612.51150 -->
+- **[Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](http://arxiv.org/abs/2612.51150v1)** （2026-12-31 / `cs.SE`） [詳細](../data/papers/2026-12-31_Can-We-Catch-Silent-Handoff-Failures-in-Agent-Teams-Before-Code-Exists-A-Metamorphic-Testing-Approach_2612.51150.md)
+  With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles…
 
-<!-- arxiv:2612.48808 -->
-- **[NL2QConfig: Translating Non-Functional Requirements into Quantum Settings](http://arxiv.org/abs/2612.48808v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_NL2QConfig-Translating-Non-Functional-Requirements-into-Quantum-Settings_2612.48808.md)
-  Quantum programs can execute successfully yet consume unnecessary resources or deliver insufficient sampling precision.
+<!-- arxiv:2612.50929 -->
+- **[EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair](http://arxiv.org/abs/2612.50929v1)** （2026-12-31 / `cs.SE`） [詳細](../data/papers/2026-12-31_EviFix-Strategy-Constrained-Evidence-Reasoning-for-Automated-Vulnerability-Repair_2612.50929.md)
+  In light of automated vulnerability repair (AVR), LLM-based approaches have emerged as a promising direction, yet they remain fundamentally limited: most existing approaches lack structured domain knowledge tailored to security repair, and…
 
-<!-- arxiv:2612.48244 -->
-- **[An Empirical Study of Architectural Violation Detection: The Effects of Rule Semantics, Finding Attribution, and Configuration Sensitivity](http://arxiv.org/abs/2612.48244v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_An-Empirical-Study-of-Architectural-Violation-Detection-The-Effects-of-Rule-Semantics-Finding-Attribution-and-Configuration-Sensitivity_2612.48244.md)
-  Evaluating static architecture-conformance tools is often circular because no independent ground truth identifies violations of the intended architecture.
+<!-- arxiv:2612.50659 -->
+- **[RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning](http://arxiv.org/abs/2612.50659v1)** （2026-12-31 / `cs.SE`） [詳細](../data/papers/2026-12-31_RLReviewer-Structured-Code-Review-Comment-Generation-with-Verification-Guided-Reinforcement-Learning_2612.50659.md)
+  Code review is a fundamental practice in modern software development, yet generating high-quality review comments remains labor-intensive.
 
-<!-- arxiv:2612.47890 -->
-- **[Mutation-Guided Hallucination Repair in Large Language Models](http://arxiv.org/abs/2612.47890v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_Mutation-Guided-Hallucination-Repair-in-Large-Language-Models_2612.47890.md)
-  Large language models (LLMs) can produce plausible but incorrect answers and code.
+<!-- arxiv:2612.50641 -->
+- **[How declarative is your query language?](http://arxiv.org/abs/2612.50641v1)** （2026-12-31 / `cs.DB`） [詳細](../data/papers/2026-12-31_How-declarative-is-your-query-language_2612.50641.md)
+  Is relational algebra declarative?
 
-<!-- arxiv:2612.47759 -->
-- **[SQLAct: SQL as the Action Space for Web Agents](http://arxiv.org/abs/2612.47759v1)** （2026-12-30 / `cs.AI`） [詳細](../data/papers/2026-12-30_SQLAct-SQL-as-the-Action-Space-for-Web-Agents_2612.47759.md)
-  LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs.
+<!-- arxiv:2612.50514 -->
+- **[COAT: Co-Optimizing Agent Trajectory Retrieval](http://arxiv.org/abs/2612.50514v1)** （2026-12-31 / `cs.DB`） [詳細](../data/papers/2026-12-31_COAT-Co-Optimizing-Agent-Trajectory-Retrieval_2612.50514.md)
+  LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step rea- soning and avoid repeating earlier mistakes on new agent tasks.
 
-<!-- arxiv:2612.47733 -->
-- **[From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis](http://arxiv.org/abs/2612.47733v1)** （2026-12-30 / `cs.DB`） [詳細](../data/papers/2026-12-30_From-Next-Steps-to-Destinations-Anticipating-Analytical-Interest-in-Exploratory-Data-Analysis_2612.47733.md)
-  Exploratory data analysis (EDA) is rarely aimless.
+<!-- arxiv:2612.50427 -->
+- **[STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization](http://arxiv.org/abs/2612.50427v1)** （2026-12-31 / `cs.DB`） [詳細](../data/papers/2026-12-31_STLQ-Efficient-Index-Construction-and-Search-with-Topological-Linkage-Vector-Quantization_2612.50427.md)
+  Multi-codebook quantization (MCQ) is widely used for approximate nearest neighbor search, enabling compact storage and fast asymmetric distance computation (ADC).
 
-<!-- arxiv:2612.47646 -->
-- **[Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems](http://arxiv.org/abs/2612.47646v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_Claims-Are-Not-Evidence-How-the-Grade-of-Evidence-Shapes-Repair-Learning-and-Monitoring-in-LLM-Agent-Systems_2612.47646.md)
-  A migration agent may report success when PostgreSQL executes the converted code.
+<!-- arxiv:2612.50184 -->
+- **[WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery](http://arxiv.org/abs/2612.50184v1)** （2026-12-31 / `cs.SE`） [詳細](../data/papers/2026-12-31_WebDevHorizon-Evaluating-Coding-Agents-on-Complete-Web-Feature-Delivery_2612.50184.md)
+  Driven by rapid advances in large language models, autonomous coding agents are increasingly applied to full-stack Web development.
 
-<!-- arxiv:2612.47558 -->
-- **[Semantic Conflicts in Web Forms: Robustness Testing for Data-Minimizing Web Agents](http://arxiv.org/abs/2612.47558v1)** （2026-12-30 / `cs.SE`） [詳細](../data/papers/2026-12-30_Semantic-Conflicts-in-Web-Forms-Robustness-Testing-for-Data-Minimizing-Web-Agents_2612.47558.md)
-  Web agents rely on web-form semantics to determine what personal information to disclose.
-
-<!-- arxiv:2612.47351 -->
-- **[QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](http://arxiv.org/abs/2612.47351v1)** （2026-12-29 / `cs.AI`） [詳細](../data/papers/2026-12-29_QuRepair-Diagnosis-Guided-LLM-Repair-for-Multi-Framework-Quantum-Software_2612.47351.md)
-  Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks.
+<!-- arxiv:2612.49671 -->
+- **[ZeroCDC: One-to-Many Database Replication Without a Change Log](http://arxiv.org/abs/2612.49671v1)** （2026-12-31 / `cs.DB`） [詳細](../data/papers/2026-12-31_ZeroCDC-One-to-Many-Database-Replication-Without-a-Change-Log_2612.49671.md)
+  Keeping derived copies in sinks such as a search index or data warehouse synchronized with a primary database is a common problem in data infrastructure.
